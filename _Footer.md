@@ -1,0 +1,1 @@
+**file-corpus** (Alpha) · Clean-Room Synthetic Test Corpus · MIT License &copy; 2026 Andrew D. Paolucci · [titanhold.ca](https://titanhold.ca) · [Repository](https://github.com/TitanHold/file-corpus) · [Security Policy](https://github.com/TitanHold/file-corpus/blob/main/SECURITY.md)
